@@ -40,6 +40,7 @@ documents the decisions, the bugs I found, and the known limitations, not only w
 
 ### 🚨 [solana-rug-radar](https://github.com/alebeta06/solana-rug-radar)
 🏅 Honourable mention · Solami sidetrack, Crypto World's Fair (83 builds)
+
 Real-time rug-pull detector on live **Solana mainnet** data. Two rules calibrated against
 17 million events from a full night of mainnet: the red one reached **97.9 % precision**,
 shown per rule, never averaged. The README documents the signals the data ruled out and
