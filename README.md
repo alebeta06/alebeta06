@@ -116,7 +116,9 @@ apps, atomic multi-seller checkout.
 
 Smart contract security is my main focus now, practicing on CodeHawks First Flights. I still take on Solana, Starknet and Ethereum bounties when they come up:
 
-- **[codehawks-security-portfolio](https://github.com/alebeta06/codehawks-security-portfolio)**: Puppy Raffle practice audit (First Flight #1). All 6 submissions validated on CodeHawks, 5 of the 10 High/Medium issues found. Written reports and Foundry PoCs for reentrancy in `refund()`, weak randomness in `selectWinner()`, `totalFees` truncation and a DoS in `enterRaffle()`. Next: Thunder Loan
+- **[codehawks-security-portfolio](https://github.com/alebeta06/codehawks-security-portfolio)**: two practice audits, each with written reports and Foundry PoCs
+  - **Puppy Raffle** (First Flight #1): all 6 submissions validated on CodeHawks, 5 of the 10 High/Medium issues found. Reentrancy in `refund()`, weak randomness in `selectWinner()`, `totalFees` truncation and a DoS in `enterRaffle()`
+  - **Thunder Loan** (AI First Flight #7): 3 High, 2 Medium, 3 Low, pending CodeHawks review. A storage collision in the upgrade that takes the flash loan fee from 0.3% to 100%, flash loans repaid through `deposit()`, and TSwap spot-price oracle manipulation. The repo's own Slither config excluded the upgrade folder, so the tool never analyzed the contract with the worst bug
 - **[cairo-audit-skill](https://github.com/alebeta06/cairo-audit-skill)**: open-source Agent Skill for AI-assisted Cairo audits
 - In my own code: bugs found by property tests, every test checked by sabotage, and known limitations written down instead of hidden
 
